@@ -1,8 +1,8 @@
-## Hey, I'm Danny 👋
+## hey, I'm danny 👋
 
-Building with AI, backend systems and hardware. More at **[dannyo17.github.io](https://dannyo17.github.io)**
+building with AI, backend systems and hardware
 
-### Tech I work with
+### tech I work with
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
